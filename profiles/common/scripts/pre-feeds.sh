@@ -7,7 +7,8 @@ prepend_feed_if_missing() {
 }
 
 echo '>>> Add Passwall Feeds >>>'
-prepend_feed_if_missing 'src-git passwall_luci https://github.com/Openwrt-Passwall/openwrt-passwall.git;main'
+prepend_feed_if_missing 'src-git passwall_luci https://github.com/Openwrt-Passwall/openwrt-passwall.git;27.1.1-1'
+prepend_feed_if_missing 'src-git passwall2_luci https://github.com/Openwrt-Passwall/openwrt-passwall2.git;27.1.1-1'
 prepend_feed_if_missing 'src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main'
 echo '<<< Completed Add Passwall Feeds <<<'
 
