@@ -14,7 +14,7 @@ echo '<<< Completed Replace Rust 1.101.x <<<'
 
 echo '>>> Replace Luci Theme Argon >>>'
 rm -rf feeds/luci/themes/luci-theme-argon
-git clone -b v2.4.8 --single-branch --depth 1 https://github.com/jerrykuku/luci-theme-argon feeds/luci/themes/luci-theme-argon
+git clone -b openwrt-21.02 --single-branch --depth 1 https://github.com/yangxu52/luci-theme-argon feeds/luci/themes/luci-theme-argon
 ./scripts/feeds update -i luci
 echo '<<< Completed Replace Luci Theme Argon <<<'
 
